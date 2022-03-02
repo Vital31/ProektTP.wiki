@@ -3,4 +3,4 @@
 
 Над проектом работали:
 
-[Sokolov Vitalii](github.com/Vital31/ProektTP/wiki/Sokolov)
+[Sokolov Vitalii](https://github.com/Vital31/ProektTP/wiki/Sokolov)
