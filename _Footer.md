@@ -24,6 +24,10 @@
 ![image](https://user-images.githubusercontent.com/58186612/178813651-46abc49c-c5f2-43ca-973f-02bf0a85a2e0.png)
 
 ## Диаграмма классов
-### ...
+### 
+![image](https://user-images.githubusercontent.com/58186612/178814076-f99247f3-ae7a-4a3a-9626-fc7d1b3fb66b.png)
+
 ## Документация
-### ...
+### 
+[TZ_PolyTurn.docx](https://github.com/Vital31/ProektTP/files/9105251/TZ_PolyTurn.docx)
+
