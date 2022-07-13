@@ -18,7 +18,9 @@
 ## Диаграмма структур репозитория 
 ### ...
 ## Докер
-### ...
+### 
+[Dockerfile_1.txt](https://github.com/Vital31/ProektTP/files/9105333/Dockerfile_1.txt)
+
 ## Юзкейс
 ### 
 ![image](https://user-images.githubusercontent.com/58186612/178813651-46abc49c-c5f2-43ca-973f-02bf0a85a2e0.png)
