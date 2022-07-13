@@ -33,3 +33,5 @@
 ### 
 [TZ_PolyTurn.docx](https://github.com/Vital31/ProektTP/files/9105251/TZ_PolyTurn.docx)
 
+## Стратегия тестирования
+### https://docs.google.com/spreadsheets/d/1aF9Gfr0Z3T6Iu7xQw81NThP5HPmFHkKiue3c0W-7jsc/edit#gid=0
